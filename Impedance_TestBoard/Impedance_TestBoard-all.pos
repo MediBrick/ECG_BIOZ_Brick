@@ -1,0 +1,48 @@
+### Footprint positions - created on 2026-04-23T07:09:03-0700 ###
+### Printed by KiCad version 9.0.8-9.0.8~ubuntu22.04.1
+## Unit = mm, Angle = deg.
+## Side : All
+# Ref     Val       Package                                      PosX       PosY       Rot  Side
+C1        10nF      C_0603_1608Metric                        160.6850   -85.5822    0.0000  top
+C2        1.0nF     C_0603_1608Metric                        160.7250  -100.0411    0.0000  top
+C3        100nF     C_0603_1608Metric                        160.6850   -80.0822    0.0000  top
+C4        220pF     C_0603_1608Metric                        160.7000  -105.0000    0.0000  top
+C5        10nF      C_0603_1608Metric                        160.7250   -89.5822    0.0000  top
+C6        1nF       C_0603_1608Metric                        160.7250   -94.5822    0.0000  top
+C7        1.0nF     C_0603_1608Metric                         81.7500   -90.0000    0.0000  top
+C8        1.0nF     C_0603_1608Metric                         81.7500   -85.0000    0.0000  top
+C9        10nF      C_0603_1608Metric                         81.7500   -75.0000    0.0000  top
+C10       10nF      C_0603_1608Metric                         81.7500   -80.0000    0.0000  top
+C11       100nF     C_0603_1608Metric                         81.7500   -70.0000    0.0000  top
+C12       47nF      C_0603_1608Metric                         81.8875   -99.9000    0.0000  top
+C13       3.3nF     C_0603_1608Metric                         81.8375  -104.9500    0.0000  top
+R1        1M        R_0603_1608Metric                        120.7500   -60.0000    0.0000  top
+R2        330K      R_0603_1608Metric                        120.7500   -64.9944    0.0000  top
+R3        100K      R_0603_1608Metric                        120.7500   -69.9889    0.0000  top
+R4        33k       R_0603_1608Metric                        120.7500   -74.9833    0.0000  top
+R5        10K       R_0603_1608Metric                        120.7500   -79.9778    0.0000  top
+R6        3K3       R_0603_1608Metric                        120.7500   -84.9722    0.0000  top
+R7        1K        R_0603_1608Metric                        120.7500   -89.9667    0.0000  top
+R8        330       R_0603_1608Metric                        120.7500   -94.9611    0.0000  top
+R9        100       R_0603_1608Metric                        120.7500   -99.9556    0.0000  top
+R10       0         R_0603_1608Metric                        120.7500  -104.9500    0.0000  top
+R11       100K      R_0603_1608Metric                        160.6850   -84.0267    0.0000  top
+R12       100K      R_0603_1608Metric                        160.7250   -98.4411    0.0000  top
+R13       10K       R_0603_1608Metric                        160.6850   -77.9822    0.0000  top
+R14       1M        R_0603_1608Metric                        160.7000  -103.4000    0.0000  top
+R15       10K       R_0603_1608Metric                        160.7250   -87.8822    0.0000  top
+R16       10K       R_0603_1608Metric                        160.7250   -92.7322    0.0000  top
+R17       10K       R_0603_1608Metric                         78.7500   -85.0000    0.0000  top
+R18       10K       R_0603_1608Metric                         78.7500   -75.0000    0.0000  top
+R19       1K        R_0603_1608Metric                         78.7500   -80.0000    0.0000  top
+R20       1K        R_0603_1608Metric                         78.7500   -70.0000    0.0000  top
+R21       100k      R_0603_1608Metric                         78.7500   -90.0000    0.0000  top
+R22       27        R_0603_1608Metric                         78.6125   -99.9000    0.0000  top
+R23       620       R_0603_1608Metric                         78.6625  -104.9500    0.0000  top
+R24       60        R_0603_1608Metric                         80.0375   -98.2000    0.0000  top
+R25       1k        R_0603_1608Metric                         80.1875  -103.2000    0.0000  top
+ST1       Standoff  Standoff_Hole-2.75mm_Clearance-1.625mm   185.0000   -55.0000    0.0000  top
+ST2       Standoff  Standoff_Hole-2.75mm_Clearance-1.625mm    55.0000   -55.0000    0.0000  top
+ST3       Standoff  Standoff_Hole-2.75mm_Clearance-1.625mm    55.0000  -120.0000    0.0000  top
+ST4       Standoff  Standoff_Hole-2.75mm_Clearance-1.625mm   185.0000  -120.0000    0.0000  top
+## End

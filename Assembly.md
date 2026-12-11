@@ -1,7 +1,7 @@
 # Assembly of ECG and BioZ Brick
 
-<a href=".\assets\pictures\ECG_BIOZ_Top_Open_without_Plugins.jpg" target="_blank">
-  <img src=".\assets\pictures\ECG_BIOZ_Top_Open_without_Plugins.jpg" style="width: 600px;">
+<a href="./assets/pictures/ECG_BIOZ_Top_Open_without_Plugins.jpg" target="_blank">
+  <img src="./assets/pictures/ECG_BIOZ_Top_Open_without_Plugins.jpg" style="width: 600px;">
 </a>
 
 ## Soldering
@@ -55,11 +55,11 @@ There are 4 sets of jumper:
     - $DRV_N$ to $BI_N$
     - $DRV_P$ to $BI_P$
 
-2) The unbalance filters for Input and Offset can be bypassed. Those are the two input pins for ECG, Bioimedance and VCM :
+2) By default ECG input is assumed to be balanced, however the effect of unbalanced electrodes can be emulated by activating filters / opening the jumper:
 
-    - $VCM_{UB}$: $VCM$ unbalance bypass
-    - $EN_{UB}$: $ECG_N$ unbalance bypass
-    - $EP_{UB}$: $ECG_P$ unbalance bypass
+    - $VCM_{UB}$: $VCM$ unbalance
+    - $EN_{UB}$: $ECG_N$ unbalance
+    - $EP_{UB}$: $ECG_P$ unbalance
 
 3) We can also disable input:
 

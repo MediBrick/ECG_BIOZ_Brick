@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "ECG_BIOZ") (type "KiCad") (uri "/home/uutzinger/Documents/GitHub/MediBrick/ECG_BIOZ_Brick/KiCad/Impedance_Potential.kicad_sym") (options "") (descr ""))
+)

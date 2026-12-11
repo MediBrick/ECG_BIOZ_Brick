@@ -1,0 +1,46 @@
+﻿Designator,Quantity,Value,Footprint,Package,MPN,DNP,Mount_Type,Description,PROD_ID,Voltage,Tolerance,Height,Manufacturer_Name,Mouser Part Number,Mouser Price/Stock,Arrow Part Number,Arrow Price/Stock
+"C1, C2, C5, C7, C8, C9",6,10uF,C_0402_1005Metric,,,,smt,Unpolarized capacitor,CAP-00000,25V,20%,,,,,,
+"C10, C12, C24, C25",4,1uF,C_0402_1005Metric,,,,smt,Unpolarized capacitor,CAP-00000,50V,10%,,,,,,
+"C11, C13, C14, C15",4,10pF,C_0402_1005Metric,,,,smt,Unpolarized capacitor,CAP-00000,25V,1%,,,,,,
+C16,1,2.2nF,C_0402_1005Metric,,,,smt,Unpolarized capacitor,CAP-00000,25V,5%,,,,,,
+C17,1,47pF,C_0402_1005Metric,,,,smt,Unpolarized capacitor,CAP-00000,25V,5%,,,,,,
+"C18, C19, C20, C22",4,47nF,C_0402_1005Metric,,,,smt,Unpolarized capacitor,CAP-00000,25V,5%,,,,,,
+C21,1,1nF,C_0402_1005Metric,,,,smt,Unpolarized capacitor,CAP-00000,50V,5%,,,,,,
+"C3, C4, C6",3,0.1uF,C_0402_1005Metric,,,,smt,Unpolarized capacitor,CAP-00000,25V,10%,,,,,,
+D1,1,Red,LED_0402_1005Metric_Red,,,,smt,Light emitting diode,DIO-16757,,,,,,,,
+"D2, D3, D4, D5, D6, D7, D8",7,ESD7551N2T5G,ESD7551N2T5G,,,,tht,"ESD Suppressors / TVS Diodes BI-DIRECTIONAL 5V ESD PR
+
+Source: http://www.onsemi.com/pub/Collateral/ESD7551-D.PDF  Datasheet",,,,,,,,,
+"DRV1, ECG1, IMPEDANCE1",3,SJ-3523-SMT-TR,CUI_SJ-3523-SMT-TR,,,,tht,"Audio Jack Connector 3.5 mm Low Profile Surface Mount Stereo Jack, 3 Pin Right-Angle https://pricing.snapeda.com/parts/SJ-3523-SMT-TR/CUI%20Devices/view-part?ref=eda Check availability",,,,,,,,,
+IC1,1,MAX30001GCWV+,BGA30C50P6X5_293X274X69,,,,tht,"MAXIM INTEGRATED / ANALOG DEVICES - MAX30001GCWV+ - 1 LEAD ECG & BIOZ AFE
+
+Source: https://datasheets.maximintegrated.com/en/ds/MAX30001G.pdf  Datasheet",,,,,,,,,
+J1,1,Header,1x08_P2.54mm,,,,tht,"Generic connector, single row, 01x08, script generated",,,,,,,,,
+JP1,1,SPI_PULLDWN,Jumper_2_NO_NoSilk,,,,tht,"Jumper, 2-pole, open",,,,,,,,,
+"JP10, JP7",2,R_TEST,Jumper_2_NO_NoSilk,,,,tht,"Jumper, 2-pole, open",,,,,,,,,
+JP11,1,BN_DRVN,Jumper_2_NO_NoSilk,,,,tht,"Jumper, 2-pole, open",,,,,,,,,
+JP12,1,EN_BN,Jumper_2_NO_NoSilk,,,,tht,"Jumper, 2-pole, open",,,,,,,,,
+JP13,1,BP_DRVP,Jumper_2_NO_NoSilk,,,,tht,"Jumper, 2-pole, open",,,,,,,,,
+JP14,1,EP_BP,Jumper_2_NO_NoSilk,,,,tht,"Jumper, 2-pole, open",,,,,,,,,
+JP2,1,INT_CSB_PULLUP,Jumper_2_NO_NoSilk,,,,tht,"Jumper, 2-pole, open",,,,,,,,,
+JP3,1,LED ON,Jumper_2_NO_NoSilk,,,,tht,,,,,,,,,,
+JP4,1,DISABLE ECG,Jumper_2_NO_NoSilk,,,,tht,"Jumper, 2-pole, open",,,,,,,,,
+JP5,1,ECG_G_EN,Jumper_2_NC_Trace_NoSilk,,,,tht,"Jumper, 2-pole, closed/bridged",,,,,,,,,
+JP6,1,DISABLE_BI,Jumper_2_NO_NoSilk,,,,tht,"Jumper, 2-pole, open",,,,,,,,,
+"JP8, JP9",2,BALANCE_EN,Jumper_2_NC_Trace_NoSilk,,,,tht,"Jumper, 2-pole, closed/bridged",,,,,,,,,
+"R1, R2, R21, R3",4,51k,R_0402_1005Metric,,,,smt,"[R1,R2]Resistor, US symbol; [R21,R3]0Ω resistor
+
+A resistor is a passive two-terminal electrical component that implements electrical resistance as a circuit element. Resistors act to reduce current flow, and, at the same time, act to lower voltage levels within circuits. - Wikipedia",,,,,,,,,
+"R10, R5, R6, R7, R8, R9",6,10,R_0402_1005Metric,,,,smt,"Resistor, US symbol",,,,,,,,,
+"R11, R12, R13, R14, R15, R17",6,100k,R_0402_1005Metric,,,,smt,"Resistor, US symbol",,,,,,,,,
+R16,1,1k,R_0402_1005Metric,,,,smt,"Resistor, US symbol",,,,,,,,,
+R18,1,100,R_0402_1005Metric,,,,smt,"Resistor, US symbol",,,,,,,,,
+"R19, R20",2,0,R_0402_1005Metric,,,,smt,"[R19]Resistor, US symbol; [R20]0Ω resistor
+
+A resistor is a passive two-terminal electrical component that implements electrical resistance as a circuit element. Resistors act to reduce current flow, and, at the same time, act to lower voltage levels within circuits. - Wikipedia",,,,,,,,,
+R23,1,10k,R_0402_1005Metric,,,,smt,"200kΩ resistor
+
+A resistor is a passive two-terminal electrical component that implements electrical resistance as a circuit element. Resistors act to reduce current flow, and, at the same time, act to lower voltage levels within circuits. - Wikipedia",,,,,,,,,
+R4,1,330k,R_0402_1005Metric,,,,smt,"Resistor, US symbol",,,,,,,,,
+U4,1,AP2112K-1.8V,SPARKFUN-POWERIC_SOT23-5,,,,tht,Voltage Regulator LDO Standard 150mA LDO voltage regulator in SOT-23 layout. Micrel part MIC5205. BP (by-pass) pin is used to lower output noise with 470pF cap.,VREG-12457,,,,,,,,
+Y1,1,SIT1533AI-H4-DCC-32.768E,SIT1533AIH4DCC32768E,,SIT1533AI-H4-DCC-32.768E,,smt,Standard Clock Oscillators 32.768KHz R2R LVCMOS -40 to 85C 100ppm,,,,0.6,SiTime,788-1533AIH4DCC32.76,https://www.mouser.co.uk/ProductDetail/SiTime/SiT1533AI-H4-DCC-32.768E?qs=5SDzjInHUKoUZz9ePr9JwA%3D%3D,SIT1533AI-H4-DCC-32.768E,https://www.arrow.com/en/products/sit1533ai-h4-dcc-32.768e/sitime?region=europe

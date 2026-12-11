@@ -1,59 +1,74 @@
+### Configuration from datasheet for typical ECG and GSR
+- VCM **200k** in series, 10uF to GND
+- VBG 1uF to GND
+- RBIAS 324k resistor to GND
+- CAPN, CAPP 1uF !
+- DRVN, DRVP 47nF to ECGP/N, no resistor / 1kOhm
+- BINN, BINP 10pF to GND, 47pF between N&P
+- BINN, BINP hardwired with resistor to ECGN/P /1kOhm
+- ECGN, ECGP 10pF to GND, 2nF between them
+- ECGN, ECGP 200kOhm resistor to specimen
+- ECGN, ECGP connected to BINN, BINP at speciemen
+- OVDD 0.1uF, 10UF capacitor to GND, feed with up to 3.6V
+
 ### Configuration of Protocentral 30001 Break Out
 Single Connector
 
-- VCM **10k** in series, no capacitor in series
-- VBG same circuit and capacitors
-- RBIAS same circuit, resistor value not given
-- CAPN, CAPP same circuit, same capacitor
-- DRVN, DRVP same circuit **47nF** in stead of 220nF
-- DRVN, DRVP, hardwired to ECGN and ECGP
-- BINN, BINP same design, no calibration resistor, 
-- BINN, BINP hardwired to ECGN and ECGP
-- ECGN, ECGP same design 47pF to GND instead of 10pF, 51k inline but no capacitor
+- VCM **10k** in series to subject, 10uF to GND, no capacitor in series
+- VBG 1uF to GND
+- RBIAS R to GND resistor value not given, DNP
+- CAPN, CAPP 10uF between P and N **!**
+- DRVN, DRVP 47nF to ECGP/N at specimen
+- DRVN, DRVP, hardwired to ECGN and ECGP at specimen
+- BINN, BINP 3 capacitors, not specified, DNP
+- BINN, BINP hardwired with 0 Ohm to ECGN and ECGP
+- ECGN, ECGP 47pF to GND instead of 10pF, capacitor between them
+- ECGN, ECGP 51k inline to specimen
+- ECGN, ECGP 0Ohm connected to BINN, BINP at specimen
 - OVDD on 1.8V, logic level conversion to 3.3V
 - no over voltage protection
 
 ### Configuration of Protocentral tinyECG
 ECG and BIOZ different connectors, DRV and BIN on the same connector
 
-- VCM **10k** in series instead of 51k, no capacitor in series
-- VBG same circuit and capacitors
-- RBIAS same circuit, resistor value not given
-- CAPN, CAPP same circuit, same capacitor
-- DRVN, DRVP same circuit **47nF** in stead of 220nF
-- BINN, BINP same design, no calibration resistor, 
-- BINN, BINP hardwired to DRVN and DRVP
-- BINN, BINP **200** Ohm resistor instead of 0 Ohm R19, R20
-- ECGN, ECGP same design **47pF** to GND instead of 10pF, same inline resistor but no capacitor
+- VCM **10k** to subject, 10uF to GND
+- VBG 1uF to GND
+- RBIAS R to GND, resistor value not given DNP
+- CAPN, CAPP 10uF
+- DRVN, DRVP 47nF to specimen, R0 to specimen
+- DRVN, DRVP separate output
+- BINN, BINP 3 capacitors, not specified, DNP
+- BINN, BINP hardwired to DRVN and DRVP with 200Ohm resistor
+- ECGN, ECGP 3 capacitors not specified,
+- ECGN, EXGP 51kOhm inline to specimen
 - OVDD on 3.3V
 - no over voltage protection
+
+### Protocentral Healthy Pi Move MAX30001C
+- VCM 10uF to GND, 10k to testpoint/specimen
+- VBG 1uF to GND
+- RBIAS resistor to GND not populated
+- CAPN, CAPP 10uF
+- DRVN, DRVP, 47nF to testpoint/specimen
+- DRVN, DRVP connected to BINN and BINP with 200Ohm resistor
+- BINN, BINP 3 capacitors but not populated
+- ECGN, ECGP 51k resistor to specimen, no capacitor network
+-
 
 ### Configuration of Evaluation Kit
-- VCM **10k** in series instead of 51k, no capacitor in series, additional offset option
-- VBG same circuit and capacitors
-- RBIAS same circuit, resistor value not given
-- CAPN, CAPP same circuit, same capacitor
-- DRVN, DRVP same circuit, 47nF in general example, 220nF BioZ, GSR
-- BINN, BINP same design
-- BINN, BINP jumper option to DRVN and DRVP
-- BINN, BINP 0 Ohm R19, R20
-- ECGN, ECGP same design, same inline resistor and capacitor
-- ECGN, ECGP jumper option to BINN, BINP
+- VCM 10k to specimen, 10uF to GND, additional offset option
+- VBG 1uF to GND
+- RBIAS 324k to GND,
+- CAPN, CAPP 10uF
+- DRVN, DRVP 0.22uF to specimen, no resistor
+- BINN, BINP 0 Ohm to specimen, C25,26,28 open, do not populate
+- BINN, BINP jumper option to DRVN and DRVP and ECGN and ECGP
+- ECGN, ECGP 0 Ohm to specimen, C8, C24, C29 do not populate
+- ECGN, ECGP jumper option to DRVN and DRVP, BINN, BINP
+- ECGN, ECGP, balance 51k//0.047uF option
 - OVDD on 3.3V
 - no over voltage protection
 
-### Configuration form Datasheet for typical ECG and GSR
-- VCM **200k** in series instead of 51k, no capacitor in series
-- VBG same circuit and capacitors
-- RBIAS same circuit, same 324k resistor
-- CAPN, CAPP same circuit, same capacitor
-- DRVN, DRVP same circuit, 47nF 
-- BINN, BINP separate connector
-- BINN, BINP same design
-- BINN, BINP resistor not specified Ohm R19, R20
-- ECGN, ECGP same design
-- ECGN, ECGP connected to BINN, BINP
-- OVDD up to 3.6V
 
 ### Configuration from Datasheet for typical simple ECG
 - ECG direct with protection resistor, no capacitor network
